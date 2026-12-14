@@ -1,0 +1,146 @@
+
+<!doctype html>
+<!-- Kertoo sivulle, että käytössä on HTML5. -->
+
+<html lang="en">
+<!-- HTML-dokumentin alku. -->
+
+<head>
+    <!-- Head-osiossa on sivun asetuksia ja linkkejä. -->
+
+    <meta charset="utf-8">
+    <!-- Mahdollistaa ääkköset ja erikoismerkit. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Tekee sivusta responsiivisen. -->
+
+    <title>Gallery Lola Jewels</title>
+    <!-- Teksti näkyy selaimen välilehdessä. -->
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tuo Bootstrapin sivulle. -->
+
+    <!-- Oma CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Yhdistää oman CSS-tiedoston. -->
+
+</head>
+
+<body class="gallery-page">
+<!-- Body sisältää kaiken sivulla näkyvän sisällön. -->
+
+    <!-- Navigation menu -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                LOLA JEWELS
+            </a>
+
+        <!-- Puhelimen valikkopainike -->
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+            <!-- Näyttää mobiilivalikon kuvakkeen. -->
+        </button>
+
+        <!-- Navigointilinkit -->
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+                <!-- Navigointilista. -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <!-- Linkki Home-sivulle. -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <!-- Linkki About-sivulle. -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+                <!-- Linkki Gallery-sivulle. -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <!-- Linkki Contact-sivulle. -->
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Navigointipalkki päättyy. -->
+
+
+<!-- Gallery section: Kuvagalleria -->
+<div class="container text-center my-5">
+
+    <h1>Our Jewellery Collection</h1>
+    <!-- Gallerian pääotsikko. -->
+
+    <p>Discover our beautiful jewellery collection.</p>
+    <!-- Gallerian esittelyteksti. -->
+
+</div>
+
+
+<!-- Kuvagallerian pääsäiliö -->
+<div class="container my-5">
+
+    <!-- Kuvien asettelurivi -->
+    <div class="row text-center">
+
+        <!-- Ensimmäinen kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./01gold.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+        <!-- Toinen kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./02flower.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+        <!-- Kolmas kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./03flower.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+        <!-- Neljäs kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./04pearl.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+        <!-- Viides kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./05earrings.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+        <!-- Kuudes kuva -->
+        <div class="col-12 col-md-4 mb-4">
+            <img src="./06ring.jpg" class="img-fluid gallery-image filter-image" alt="Jewellery">
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Sivun alaosa -->
+<footer>
+    <p>© 2026 Lola Jewels | All rights reserved.</p>
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Mahdollistaa mobiilivalikon toiminnan. -->
+
+</body>
+</html>

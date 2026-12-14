@@ -1,0 +1,182 @@
+/* Navigation menu - same layout on every page */
+
+nav.navbar {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 56px;
+    margin: 0 0 20px 0;
+    border-radius: 0;
+}
+
+nav.navbar > .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+nav.navbar .navbar-collapse {
+    align-items: center;
+}
+
+nav.navbar .navbar-nav {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Contact page background */
+
+.contact-page {
+    background-image: url("contact-background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #704e25;
+
+}
+
+
+/* Contact page headings and paragraphs */
+
+.contact-page h1 {
+    color: #704e25;
+}
+
+.contact-page p {
+    color: #84583a;
+    font-size: 15px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+
+/* Contact form */
+
+#contact {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(245, 230, 211, 0.9);
+    border-radius: 5px;
+}
+
+.contact-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/* Table */
+
+.contact-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.contact-page th,
+.contact-page td {
+    border: 2px solid #d6b99f;
+    padding: 10px;
+    text-align: left;
+}
+
+.contact-page td {
+    color: #704e25;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* Form fields */
+
+.contact-page label {
+    font-weight: bold;
+    color: #704e25;
+}
+
+.contact-page input[type="text"],
+.contact-page input[type="email"] {
+    padding: 8px;
+    border: 1px solid #d6b99f;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.contact-page textarea {
+    padding: 8px;
+    border: 1px solid #d6b99f;
+    border-radius: 4px;
+    width: 100%;
+    min-height: 120px;
+}
+
+
+/* Submit button */
+
+.transition-button {
+    background-color: #84583a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.transition-button:hover {
+    background-color: #704e25;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-page footer p {
+    color: #704e25;
+}
+
+
+/* Gallery images */
+
+.filter-image {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.filter-image:hover {
+    filter: grayscale(0%);
+}
+
+
+/* Mobile styles */
+
+@media (max-width: 600px) {
+    #contact {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    .contact-page table {
+        width: 100%;
+    }
+
+    .contact-page th,
+    .contact-page td {
+        padding: 8px;
+    }
+}
+nav.navbar > .container {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
