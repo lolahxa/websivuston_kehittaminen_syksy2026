@@ -1,4 +1,4 @@
-/* Navigation menu - same layout on every page */
+/* Navigation menu - se on sama kaikilla sivuilla */
 
 nav.navbar {
     display: flex;
@@ -26,20 +26,8 @@ nav.navbar .navbar-nav {
     align-items: center;
 }
 
-/* Contact page background */
 
-.contact-page {
-    background-image: url("contact-background.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: #704e25;
-
-}
-
-
-/* Contact page headings and paragraphs */
+/* Contact sivu, otsikot ja tekstit */
 
 .contact-page h1 {
     color: #704e25;
@@ -49,11 +37,21 @@ nav.navbar .navbar-nav {
     color: #84583a;
     font-size: 15px;
     margin-bottom: 4px;
-    font-weight: bold;
 }
 
+/* Contact sivun taustakuva */
 
-/* Contact form */
+.contact-page {
+    background-image: url("holding bracelet.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #704e25;
+
+}
+
+/* Yhteydenottolomake */
 
 #contact {
     max-width: 700px;
@@ -91,7 +89,7 @@ nav.navbar .navbar-nav {
 }
 
 
-/* Form fields */
+/* Yhteystietojen kentät */
 
 .contact-page label {
     font-weight: bold;
@@ -114,8 +112,16 @@ nav.navbar .navbar-nav {
     min-height: 120px;
 }
 
+/* Contact sivun tekstiväri */
 
-/* Submit button */
+.contact-page h1,
+.contact-page p,
+.contact-page label,
+.contact-page td {
+    color: white;
+}
+
+/* Lähetyspainike */
 
 .transition-button {
     background-color: #84583a;
@@ -131,20 +137,42 @@ nav.navbar .navbar-nav {
     background-color: #704e25;
 }
 
+/* General heading style */
+h1 {
+    color: #493525;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
 
-/* Footer */
+h2 {
+    color: #493525;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
 
+
+/* General paragraph style */
+p {
+    color: #786554;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+
+
+/* Alapalkki */
 footer {
     text-align: center;
     padding: 20px;
 }
 
-.contact-page footer p {
-    color: #704e25;
-}
-
-
-/* Gallery images */
+/* Gallery kuvat ja värit, alla popup animaatio */
 
 .filter-image {
     filter: grayscale(100%);
@@ -155,8 +183,15 @@ footer {
     filter: grayscale(0%);
 }
 
+.gallery-image {
+    transition: transform 0.3s ease;
+}
 
-/* Mobile styles */
+.gallery-image:hover {
+    transform: scale(1.05);
+}
+
+/* Mobiili tyylit */
 
 @media (max-width: 600px) {
     #contact {
@@ -172,11 +207,4 @@ footer {
     .contact-page td {
         padding: 8px;
     }
-}
-nav.navbar > .container {
-    max-width: 1140px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 12px;
-    padding-right: 12px;
 }

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 
-<head>
+    <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -10,12 +10,12 @@
      <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Oma CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
     <!-- About-sivun omat tyylit -->
     <style>
-        /* About-sivun sisältö */
+        /* About-sivun sisältöä */
         .about-section {
             min-height: 75vh;
             display: flex;
@@ -29,7 +29,7 @@
             padding: 35px 45px 35px 15px;
         }
 
-        /* Pieni otsikko */
+        /* Pienempi alla oleva otsikko */
         .small-heading {
             color: #a17b55;
             letter-spacing: 3px;
@@ -56,7 +56,7 @@
             margin-bottom: 18px;
         }
 
-        /* Korukuva */
+        /* Korukuva oikealla */
         .about-image {
             width: 100%;
             height: 560px;
@@ -64,20 +64,7 @@
             object-position: center;
         }
 
-        /* Alatunniste */
-        .about-page footer {
-            background-color: #faf7f2;
-            border-top: 1px solid #e9e1d7;
-            padding: 18px;
-        }
-
-        .about-page footer p {
-            color: #786554;
-            font-weight: normal;
-            margin: 0;
-        }
-
-        /* Mobiilinäytön asettelu */
+        /* Mobiilinäytön asettelu koska about sivu on hiukan erilainen */
         @media (max-width: 767px) {
             .about-text {
                 padding: 25px 15px;
@@ -94,12 +81,11 @@
     </style>
 </head>
 
-<body class="contact-page">
+<body class="about-page">
 
-    <!-- Navigation menu -->
     <nav class="navbar navbar-expand-lg navbar-light">
 
-        <div class="container">
+        <div class="container-fluid px-5">
 
             <a class="navbar-brand" href="index.html">
                 LOLA JEWELS
@@ -115,44 +101,37 @@
 
           <!-- Navigointilinkit -->
         <div class="collapse navbar-collapse" id="menu">
-            <!-- collapse piilottaa valikon pienellä näytöllä.
-            navbar-collapse mahdollistaa sen avaamisen painikkeella.
-            id="menu" yhdistää tämän osan yllä olevaan painikkeeseen. -->
+            <!-- collapse piilottaa valikon pienellä näytöllä. id="menu" yhdistää tämän osan yllä olevaan painikkeeseen. -->
 
             <ul class="navbar-nav ms-auto">
-                <!-- ul tarkoittaa listaa.
-                navbar-nav muotoilee listan Bootstrapin navigointivalikoksi.
-                ms-auto siirtää linkit oikealle. -->
+                <!-- ul tarkoittaa listaa. Navbar-nav muotoilee listan Bootstrapin navigointivalikoksi. -->
 
                 <li class="nav-item">
                     <a class="nav-link" href="index.html">Home</a>
                 </li>
-                <!-- li tarkoittaa yhtä listan kohtaa.
-                a luo linkin.
-                nav-link antaa linkille Bootstrap-tyylin.
-                href kertoo, mille sivulle linkki vie. -->
+                <!-- li tarkoittaa yhtä listan kohtaa. -->
 
                 <li class="nav-item">
                     <a class="nav-link" href="about.html">About</a>
                 </li>
-                <!-- Linkki About-sivulle. -->
+                <!-- Linkki About sivulle. -->
 
                 <li class="nav-item">
                     <a class="nav-link" href="gallery.html">Gallery</a>
                 </li>
-                <!-- Linkki Gallery-sivulle. -->
+                <!-- Linkki Gallery sivulle. -->
 
                 <li class="nav-item">
                     <a class="nav-link" href="contact.html">Contact</a>
                 </li>
-                <!-- Linkki Contact-sivulle. -->
+                <!-- Linkki Contact sivulle. -->
 
             </ul>
             <!-- Navigointilista päättyy. -->
         </div>
     </div>
 </nav>
-<!-- Navigointipalkki päättyy. -->
+<!-- Navigointipalkki -II-. -->
 
 
 <!-- About section -->
@@ -192,7 +171,7 @@
         <!-- Korukuva oikealla -->
         <div class="col-md-7">
 
-            <img src="./holding bracelet.png"
+            <img src="./flowerabout.png"
             class="about-image"
             alt="Woman holding a delicate jewellery bracelet">
 
@@ -203,8 +182,7 @@
 
 
 <!-- Footer -->
-<footer class="text-center">
-
+<footer class="site-footer">
     <p>© 2026 Lola Jewels | All rights reserved.</p>
 
 </footer>
